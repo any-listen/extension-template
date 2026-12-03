@@ -18,9 +18,9 @@
   },
   "devDependencies": {
     "@any-listen/extension-kit": "^0.1.20",
-    "@types/node": "^25.9.8",
-    "eslint": "^9.39.4",
-    "oxfmt": "^0.70.0"
+    "@types/node": "^25.9.12",
+    "eslint": "^10.16.0",
+    "oxfmt": "^0.81.0"
   },
   "engines": {
     "node": ">= 22"
